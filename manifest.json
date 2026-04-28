@@ -1,0 +1,19 @@
+{
+  "name": "晶胞拼装器 v5.0.1",
+  "short_name": "晶胞拼装器",
+  "description": "高中化学晶胞结构交互展示工具",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08111f",
+  "theme_color": "#08111f",
+  "icons": [
+    {
+      "src": "app%E7%9A%84%E5%9B%BE%E6%A0%87.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
